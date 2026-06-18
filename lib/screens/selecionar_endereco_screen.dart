@@ -48,6 +48,8 @@ class _SelecionarEnderecoScreenState
       setState(() => _erro = 'Selecione um endereço.');
       return;
     }
+    final corPrimaria =
+        Color(int.parse(AppConfig.corPrimaria.replaceAll('#', '0xFF')));
     final endereco = _enderecos.firstWhere((e) => e.id == _selecionadoId);
     setState(() { _calculando = true; _erro = ''; });
 
